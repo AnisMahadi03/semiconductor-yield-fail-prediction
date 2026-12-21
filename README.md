@@ -8,7 +8,7 @@ Explore which process sensors are associated with failing chips, and build
 a model that flags chips likely to fail.
 
 ## Data
-- 1,567 chips, 590 sensors, 6.6% fail rate (104 fails)
+- 1,567 observations, 590 sensor features, 6.6% fail rate (104 fails)
 - Source: UCI Machine Learning Repository (SECOM dataset)
 - The dataset file is not included in this repository; download it from UCI
 
